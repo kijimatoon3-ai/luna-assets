@@ -1,0 +1,14 @@
+{
+ "next": 2161,
+ "draws": 2160,
+ "luna": [
+  6,
+  25,
+  31,
+  39,
+  40,
+  42
+ ],
+ "random": [],
+ "method": "v3 seven viewpoints equal weight, softmax T=1"
+}
